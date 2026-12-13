@@ -1098,6 +1098,14 @@
   b2_integration: ""
   last_verified: 2026-10-22
 
+- name: API.market
+  url: https://api.market/category/audio-speech
+  docs_url: https://docs.api.market
+  description: API marketplace with REST and MCP access to hosted text-to-speech and speech-to-text models such as Kokoro 82M, Resemble AI Chatterbox and NeonAI Coqui TTS, called with one API key across models.
+  category: text-to-speech-apis
+  b2_integration: ""
+  last_verified: 2026-12-13
+
 - name: CloudGPU
   url: https://cloudgpu.app
   docs_url: https://cloudgpu.app/docs
