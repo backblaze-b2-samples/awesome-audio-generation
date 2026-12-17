@@ -1098,6 +1098,19 @@
   b2_integration: ""
   last_verified: 2026-10-22
 
+- name: Magic Hour
+  url: https://magichour.ai
+  docs_url: https://docs.magichour.ai/tools/audio-tools
+  description: REST API for text-to-speech voice generation, voice cloning, and AI music generation, alongside video and image workflows.
+  category: text-to-speech-apis
+  sdks:
+    - {language: Python, url: https://github.com/magichourhq/magic-hour-python}
+    - {language: Node.js, url: https://github.com/magichourhq/magic-hour-node}
+    - {language: Go, url: https://github.com/magichourhq/magic-hour-go}
+    - {language: Rust, url: https://github.com/magichourhq/magic-hour-rust}
+  b2_integration: ""
+  last_verified: 2026-12-16
+
 - name: CloudGPU
   url: https://cloudgpu.app
   docs_url: https://cloudgpu.app/docs
